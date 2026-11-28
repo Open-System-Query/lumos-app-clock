@@ -1,0 +1,17 @@
+{
+  "id": "clock",
+  "name": "Clock",
+  "version": "1.0.0",
+  "category": "Utilities",
+  "brandHex": "#2E6A9E",
+  "permissions": [
+    "HardwareAudio"
+  ],
+  "services": [
+    "ILumosAudioService",
+    "ILumosDisplayService",
+    "ILumosSystemService"
+  ],
+  "sdk": "OpenSystemQuery.LUMOS.Sdk >= 1.0.0",
+  "registrar": "LUMOS.App.Clock.AppModule"
+}
